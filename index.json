@@ -1,12 +1,12 @@
 {
   "name": "探险者指南针结构汉化（合并版）",
-  "version": "1.5",
-  "file": "explorerscompass-zh_cn-v1.5.zip",
-  "download": "https://cmz-guayan.github.io/structuredump-pack/explorerscompass-zh_cn-v1.5.zip",
-  "sha1": "6cda275b85a7e096d9735b07c1d6ff6616a7b719",
-  "size": 55146,
+  "version": "1.6",
+  "file": "explorerscompass-zh_cn-v1.6.zip",
+  "download": "https://cmz-guayan.github.io/structuredump-pack/explorerscompass-zh_cn-v1.6.zip",
+  "sha1": "2c1168f50f1345af969e5d341283d06b270b08bc",
+  "size": 55257,
   "pack_format": 15,
-  "keys": 2570,
-  "updated": "2026-11-30 12:30:51",
-  "structures": 718
+  "keys": 2587,
+  "structures": 718,
+  "updated": "2026-11-30 13:06:52"
 }
