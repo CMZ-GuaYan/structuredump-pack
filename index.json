@@ -1,0 +1,16 @@
+﻿{
+  "name": "StructureDump 汉化包索引",
+  "updated": "2026-11-30",
+  "packs": [
+    {
+      "id": "explorerscompass_zh_cn",
+      "title": "探险者指南针结构汉化",
+      "version": "1.4",
+      "file": "explorerscompass-zh_cn-v1.4.zip",
+      "sha1": "d3a8f13e8a9678675da1cd19d3a3be634fc15bd7",
+      "size": 52850,
+      "pack_format": 15,
+      "minecraft": "1.20.1"
+    }
+  ]
+}
