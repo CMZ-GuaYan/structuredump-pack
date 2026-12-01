@@ -1,21 +1,32 @@
-# 探险者指南针结构汉化（合并版）
+# 探险者指南针结构汉化
 
-显示格式：`[模组名]结构中文名(英文结构名)`
+给探险者指南针（Explorer's Compass）用的结构名中文对照资源包，显示格式固定为：
 
-## 当前版本 v1.6
-- 键数：2587（结构键 2555，覆盖运行时全部 718 个结构 ID）
-- 文件：explorerscompass-zh_cn-v1.6.zip（55257 B，sha1 2c1168f5…）
-- 适配：Minecraft 1.20.1 / pack_format 15
-- v1.6 变更：208 条改用模组自带官方译名；补入 17 个官方有而包里缺的键；全量统一为 `[模组]中文(英文)` 格式（内层括号改全角）；去重
+`[模组名]结构中文名(英文结构名)`
+
+## 内容
+
+- 覆盖整合包运行时实际注册的结构，逐条对照生成，不依赖人工整理的清单
+- 优先采用各模组自带的官方中文译名，官方没有的按 `[模组]中文(英文)` 的命名逻辑补全
+- 按命名空间（mod id）分段，段内按结构英文名排序，段落标题就是模组中文名
+- 纯客户端资源包，不修改任何模组文件，可随时启用或停用
 
 ## 安装
-1. 下载 zip，放进 `versions/<整合包>/config/paxi/resourcepacks/`（Paxi 自动加载）
-   或 `versions/<整合包>/resourcepacks/` 后手动启用
-2. 探险者指南针配置需保持 `translateStructureNames = true`
 
-## 更新索引
-- 索引：https://cmz-guayan.github.io/structuredump-pack/index.json
-- 直链：https://cmz-guayan.github.io/structuredump-pack/explorerscompass-zh_cn-v1.6.zip
+1. 打开索引文件取最新包： <https://cmz-guayan.github.io/structuredump-pack/index.json> ，其中 `download` 字段就是当前包的直链
+2. 把 zip 放进 `versions/<整合包>/resourcepacks/`，在游戏内启用；或者交给 Paxi 放在 `config/paxi/resourcepacks/`
+3. 探险者指南针的配置保持 `translateStructureNames = true`
 
-## 配套 mod
-StructureDump（Forge 1.20.1）：进世界后导出 `config/structure_dump/`（structures.csv、lang_en_us.json、lang_zh_cn.json、一键资源包 zip），用于换整合包时重新提取结构并生成 lang。
+## 更新方式
+
+本页不固定版本号，最新的包名、大小、sha1 和更新时间都以 `index.json` 为准。整合包结构有增减时，重新导出并覆盖上传同名索引条目即可，安装地址不变。
+
+## 配套 mod：StructureDump
+
+Forge 1.20.1 下的一个小工具，进世界后把当前整合包的结构注册表导出到 `config/structure_dump/`：
+
+- `structures.csv`：结构键、命名空间、路径、模组 ID、英文兜底名
+- `lang_en_us.json` / `lang_zh_cn.json`：可直接用于生成资源包的语言文件
+- 一键可用的资源包 zip
+
+换整合包时用它重新导出结构清单，再按同样的命名规则生成语言文件，就能产出新的汉化包。
