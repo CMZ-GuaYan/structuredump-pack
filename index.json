@@ -3,10 +3,10 @@
   "version": "1.9",
   "file": "explorerscompass-zh_cn-v1.9.zip",
   "download": "https://cmz-guayan.github.io/structuredump-pack/explorerscompass-zh_cn-v1.9.zip",
-  "sha1": "e18a7d8e8f10e76cb31c746c7cb4800bbbb7e4c7",
-  "size": 56164,
+  "sha1": "8a32658316346b606e6c3337c6ad2dc62ad5572e",
+  "size": 56344,
   "pack_format": 15,
-  "keys": 2586,
-  "structures": 718,
-  "updated": "2026-11-30 17:16:12"
+  "keys": 2589,
+  "structures": 721,
+  "updated": "2026-12-11 18:14:09"
 }
